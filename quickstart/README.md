@@ -18,13 +18,13 @@ This n8n workflow template lets you chat with files downloaded via HTTP (.docx, 
 	1. Name your Assistant `n8n-assistant` and create it in the `United States` region
 	2. If you use a different name or region, update the related nodes to reflect these changes
 	3. No need to configure a Chat model or Assistant instructions
-2. Setup Pinecone API key credential in n8n
+2. Set up Pinecone API key credential in n8n
 	1. In the Upload file to assistant node -> PineconeApi section, select Create new credential
 	2. Paste in your Pinecone API key in the API Key field
-3. Setup Pinecone MCP Bearer auth credential in n8n
+3. Set up Pinecone MCP Bearer auth credential in n8n
 	1. In the Pinecone Assistant node -> Credential for Bearer Auth section, select Create new credential
 	2. Set the Bearer Token field to your Pinecone API key used in the previous step
-4. Setup the Open AI credential in n8n
+4. Set up the Open AI credential in n8n
 	1. In the OpenAI Chat Model node -> Credential to connect with, select Create new credential
 	2. Set the API Key field to your OpenAI API key
 5. Activate the workflow or test it with a manual execution to ingest the documents

@@ -21,7 +21,7 @@ This n8n workflow template lets you extract insights from comments on your Linke
 1. Create a Pinecone Assistant in the Pinecone Console [here](https://app.pinecone.io/organizations/-/projects/-/assistant) 
 	1. Name your Assistant `n8n-assistant`
 	2. No need to configure a Chat model or Assistant instructions
-2. Setup Pinecone API key, OpenAI API key, and Apify API token as credentials in n8n
+2. Set up Pinecone API key, OpenAI API key, and Apify API token as credentials in n8n
 3. In the Set LinkedIn url node, enter your LinkedIn profile url, for a personal or company profile
 4. Select your Assistant Name in each of the Pinecone Assistant nodes, if it's not already
 5. Schedule or manually execute Step 1 and 2 to extract the LinkedIn comment data and upload to Pinecone Assistant

@@ -18,11 +18,11 @@ This n8n workflow template lets you chat with Pinecone release notes files downl
 1. Create a Pinecone Assistant in the Pinecone Console [here](https://app.pinecone.io/organizations/-/projects/-/assistant) 
 	1. Name your Assistant `n8n-assistant`
 	2. No need to configure a Chat model or Assistant instructions
-2. Setup Pinecone API key credential in n8n
+2. Set up Pinecone API key credential in n8n
 	1. In the Upload file to Assistant node -> PineconeApi section, select Create new credential
 	2. Paste in your Pinecone API key in the API Key field
 3. Select your Assistant Name in each of the Pinecone Assistant nodes
-4. Setup the Open AI credential in n8n
+4. Set up the Open AI credential in n8n
 	1. In the OpenAI Chat Model node -> Credential to connect with, select Create new credential
 	2. Set the API Key field to your OpenAI API key
 5. Activate the workflow or test it with a manual execution to ingest the documents

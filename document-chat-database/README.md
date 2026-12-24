@@ -29,21 +29,21 @@ Try our n8n quickstart for Pinecone Assistant [here](https://docs.pinecone.io/gu
 	3. Set the Dimension to `1536`
 	4. Leave everything else as default
 	5. If you use a different index name, update the related nodes to reflect this change
-2. Setup your Google Drive OAuth2 API credential in n8n
+2. Set up your Google Drive OAuth2 API credential in n8n
 	1. In the File added node -> Credential to connect with, select Create new credential
 	2. Set the Client ID and Client Secret from the values generated in the prerequisites
 	3. Set the OAuth Redirect URL from the n8n credential in the Google Cloud Console ([instructions](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service/#create-your-google-oauth-client-credentials))
 	4. Name this credential `Google Drive account` so that other nodes reference it
-3. Setup Pinecone API key credential in n8n
+3. Set up Pinecone API key credential in n8n
 	1. In the Pinecone Vector Store node -> Credential to connect with, select Create new credential
 	2. Paste in your Pinecone API key in the API Key field
 	3. Name this credential  `Pinecone` so that other nodes reference it
-4. Setup the Open AI credential in n8n
+4. Set up the Open AI credential in n8n
 	1. In the OpenAI Chat Model node -> Credential to connect with, select Create new credential
 	2. Set the API Key field to your OpenAI API key
-5. Setup the Cohere credential in n8n
+5. Set up the Cohere credential in n8n
 	1. In the Cohere Reranker node -> Credential to connect with, select Create new credential
-	2. Set the API Key field to your OpenAI API key
+	2. Set the API Key field to your Cohere API key
 6. Add files to a Drive folder named `n8n-pinecone-demo` in the root of your My Drive
 	1. Download these files and add them to the Drive folder
 		1. https://docs.pinecone.io/release-notes/2022.md

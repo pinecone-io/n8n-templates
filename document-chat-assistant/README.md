@@ -22,16 +22,16 @@ This n8n workflow template lets you chat with your Google Drive documents (.docx
 1. Create a Pinecone Assistant in the Pinecone Console [here](https://app.pinecone.io/organizations/-/projects/-/assistant) 
 	1. Name your Assistant `n8n-assistant`
 	2. No need to configure a Chat model or Assistant instructions
-2. Setup your Google Drive OAuth2 API credential in n8n
+2. Set up your Google Drive OAuth2 API credential in n8n
 	1. In the File added node -> Credential to connect with, select Create new credential
 	2. Set the Client ID and Client Secret from the values generated in the prerequisites
 	3. Set the OAuth Redirect URL from the n8n credential in the Google Cloud Console ([instructions](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service/#create-your-google-oauth-client-credentials))
 	4. Name this credential `Google Drive account` so that other nodes reference it
-3. Setup Pinecone API key credential in n8n
+3. Set up Pinecone API key credential in n8n
 	1. In the Upload file to Assistant node -> PineconeApi section, select Create new credential
 	2. Paste in your Pinecone API key in the API Key field
 4. Select your Assistant Name in each of the Pinecone Assistant nodes
-5. Setup the Open AI credential in n8n
+5. Set up the Open AI credential in n8n
 	1. In the OpenAI Chat Model node -> Credential to connect with, select Create new credential
 	2. Set the API Key field to your OpenAI API key
 6. Add your files to a Drive folder named `n8n-pinecone-demo` in the root of your My Drive

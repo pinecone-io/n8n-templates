@@ -22,7 +22,7 @@ This n8n workflow template lets customer support representatives query support d
 1. Create a Pinecone Assistant in the Pinecone Console [here](https://app.pinecone.io/organizations/-/projects/-/assistant) 
 	1. Name your Assistant `n8n-assistant`
 	2. No need to configure a Chat model or Assistant instructions
-2. Setup Pinecone API key, OpenAI API key, Slack access token, and Dropbox access token as credentials in n8n
+2. Set up Pinecone API key, OpenAI API key, Slack access token, and Dropbox access token as credentials in n8n
 3. Create a channel dedicated to this workflow named `support-queries` and invite your Slack app to it
 4. Select your Assistant Name in each of the Pinecone Assistant nodes, if it's not already
 5. Manually execute Step 1 to upload the documents from Dropbox to Pinecone Assistant
