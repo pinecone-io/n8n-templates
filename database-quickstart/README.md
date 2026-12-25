@@ -24,11 +24,11 @@ Try our n8n quickstart for Pinecone Assistant [here](https://docs.pinecone.io/gu
 	3. Set the Dimension to `1536`
 	4. Leave everything else as default
 	5. If you use a different index name, update the related nodes to reflect this change
-2. Setup Pinecone API key credential in n8n
+2. Set up Pinecone API key credential in n8n
 	1. In the Pinecone Vector Store node -> Credential to connect with, select Create new credential
 	2. Paste in your Pinecone API key in the API Key field
 	3. Name this credential  `Pinecone` so that other nodes reference it
-3. Setup the Open AI credential in n8n
+3. Set up the Open AI credential in n8n
 	1. In the OpenAI Chat Model node -> Credential to connect with, select Create new credential
 	2. Set the API Key field to your OpenAI API key
 4. Activate the workflow or test it with a manual execution to ingest the documents

@@ -21,7 +21,7 @@ This workflow shows you how a vacation rental property manager can manage multip
 1. Create three Pinecone Assistants in the Pinecone Console [here](https://app.pinecone.io/organizations/-/projects/-/assistant) 
 	1. Name your Assistants `n8n-vacation-rental-property-lakeside`, `n8n-vacation-rental-property-birchwood`, `n8n-vacation-rental-property-hillcrest`
 	2. No need to configure a Chat model or Assistant instructions
-2. Setup your Google Drive OAuth2 API, Pinecone API, and OpenAI credentials in n8n
+2. Set up your Google Drive OAuth2 API, Pinecone API, and OpenAI credentials in n8n
 3. Select your Assistant Name in each of the respective Pinecone Assistant nodes
 4. Ask Claude or ChatGPT to generate fictional data in markdown file(s) for each property. You'll use this data in the next step. Using this prompt:
 ```
